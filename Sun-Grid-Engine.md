@@ -1,4 +1,6 @@
-### Job script file
+# Batch Job
+
+### Script file
 
 assoc.sh
 
@@ -26,6 +28,11 @@ rtm-gwas-assoc --vcf geno.vcf --covar gsc.evec --pheno pheno.txt \
 date
 ```
 
-### Submits the job
+### Submitting jobs
 
     qsub assoc.sh
+
+# Interactive Job
+
+    qrsh
+
