@@ -33,3 +33,8 @@ Type the IP address and click `Open` button
 ### Linux, macOS
 
     ssh username@172.30.0.82
+
+# Job Scheduler
+
+[Sun Grid Engine](Sun-Grid-Engine-(qsub))
+
