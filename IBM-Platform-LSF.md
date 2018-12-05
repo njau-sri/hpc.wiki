@@ -20,7 +20,8 @@ export OMP_NUM_THREADS=24
 
 date
 
-rtm-gwas-assoc --openmp --vcf geno.vcf --covar gsc.evec --pheno pheno.txt --alpha 0.05 --rsq 0.981 --no-gxe
+rtm-gwas-assoc --vcf geno.vcf --covar gsc.evec --pheno pheno.txt \
+    --openmp --alpha 0.05 --rsq 0.981 --no-gxe
 
 date
 ```
@@ -28,6 +29,3 @@ date
 ### Submits the job
 
     bsub < assoc.sh
-
-
-
