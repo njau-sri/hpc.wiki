@@ -1,6 +1,10 @@
 # Server Information
 
-### IP
+* [Cluster Status (Campus Network)](http://172.30.0.82/ganglia/)
+
+* [System Information (Campus Network)](http://172.30.0.82/phpsysinfo/)
+
+### IP address
 
 172.30.0.82
 
