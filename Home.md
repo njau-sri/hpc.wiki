@@ -1,1 +1,1 @@
-Welcome to the hpc wiki!
+Welcome to the NCSI HPC wiki!
