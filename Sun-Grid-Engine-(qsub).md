@@ -14,11 +14,11 @@ assoc.sh
 #$ -l mem_free=4G
 
 # BSUB OPTIONS
-#BSUB -n 24
+#BSUB -n 4
 #BSUB -e %J.err
 #BSUB -o %J.out
 
-export OMP_NUM_THREADS=24
+export OMP_NUM_THREADS=4
 
 date
 
