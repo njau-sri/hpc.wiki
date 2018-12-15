@@ -2,6 +2,8 @@
 
 ### Script file
 
+Examples: https://github.com/njau-sri/hpc/tree/master/qsub
+
 assoc.sh
 
 ```
