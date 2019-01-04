@@ -4,7 +4,7 @@ There are two types of jobs, **Batch Job** and **Interactive Job**
 
 **Interactive Job** is for task taking short run time, and provide a computation terminal for command execution
 
-# Batch Job
+## Batch Job
 
 Suitable for computing tasks taking long running time
 
@@ -52,7 +52,7 @@ qstat command to view task status
 qdel plus task number to cancel corresponding calculation task.
 
 
-# Interactive Job
+## Interactive Job
 
     qrsh
 
