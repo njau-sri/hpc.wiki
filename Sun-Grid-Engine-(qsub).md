@@ -1,7 +1,3 @@
-
-
-# Job Type
-
 There are two types of jobs, **Batch Job** and **Interactive Job**
 
 **Batch Job** is for task taking long run time, and requires a job script for submission
