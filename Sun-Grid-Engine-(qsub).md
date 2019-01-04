@@ -66,6 +66,6 @@ To cancel a job, use `qdel <job-ID>`. For example
 
 ## Interactive Job
 
-Suitable for task taking shorter run time. In login node, type `qrsh` command directly to request a terminal from compute nodes, and then commands can be executed directly.
+Suitable for task taking short run time. In login node, type `qrsh` command directly to request a terminal from compute nodes, and then commands can be executed directly.
 
     qrsh
