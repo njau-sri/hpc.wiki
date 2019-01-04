@@ -44,5 +44,7 @@ Type the IP address and click **Open** button
 
 # Job Scheduler
 
+The login node is only used for job submission and file transferring. It is forbidden to execute job commands directly for computation. Jobs can be only submitted through Sun Grid Engine.
+
 [Sun Grid Engine](Sun-Grid-Engine-(qsub))
 
