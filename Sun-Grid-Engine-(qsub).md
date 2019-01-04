@@ -46,7 +46,7 @@ Then enter the following two commands in turn and press **Enter**.
 
 where `:set fileformat=unix` converts newline characters to `LF`, and `:wq` saves the file and exits. You can also use `:set fileformat=dos` to convert newline characters back to `CR+LF`.
 
-### Submit a job
+**Submit a job**
 
 To submit a job, use `qsub <job-script-file>` command. For example,
 
@@ -54,11 +54,11 @@ To submit a job, use `qsub <job-script-file>` command. For example,
 
 After submitting the job, a **job-ID** number will be assigned to the job immediately. A log file will be also created for the job, and is named as `<job-script-filename>.o<job-ID>`, e.g. `hello.o5968`.
 
-### Check job status
+**Check job status**
 
     qstat
 
-### Cancel a job
+**Cancel a job**
 
 To cancel a job, use `qdel <job-ID>`. For example
 
