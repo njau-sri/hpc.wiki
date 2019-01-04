@@ -9,6 +9,8 @@
 
 # System Extra
 
+Please check the directory `/opt/` before usage.
+
 | Name | Version | Path | Manual |
 |---|---|---|---|
 | Perl | 5.14.2 | /opt/perl/bin/ | |
@@ -16,6 +18,8 @@
 | Python 3 | 3.3.4 | /opt/python/bin/ | https://docs.python.org/3/ |
 
 # Shared Apps
+
+Please check the directory `/share/apps/` before usage.
 
 | Name | Version | Path | Manual |
 |---|---|---|---|
