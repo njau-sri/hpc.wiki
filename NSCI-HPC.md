@@ -28,11 +28,15 @@ Storage: 24 TB
 
 ### Windows
 
-Download and install PuTTY software
+Download and install the **PuTTY** software
 
 https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
-Type the IP address and click `Open` button
+Type the IP address and click **Open** button
+
+![PuTTY Configuration](https://github.com/njau-sri/hpc/blob/master/html/img/putty1.png)
+
+![PuTTY Terminal](https://github.com/njau-sri/hpc/blob/master/html/img/putty2.png)
 
 ### Linux, macOS
 
