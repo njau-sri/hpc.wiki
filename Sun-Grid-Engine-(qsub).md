@@ -10,26 +10,38 @@ There are two types of jobs, **Batch Job** and **Interactive Job**
 
 # Batch Job
 
-There are sample job scripts can be download from https://github.com/njau-sri/hpc/tree/master/qsub
+Suitable for computing tasks taking long running time
 
-### Script file
+Firstly prepare a task script, and then submit it using `qsub` command
 
-assoc.sh
+    qsub hello.sh
+
+Sample job scripts can be download from https://github.com/njau-sri/hpc/tree/master/qsub
+
+The **hello.sh** is a job script file, and the contents are
 
 ```
 #!/bin/bash
-
+#
 #$ -cwd
 #$ -j y
 #$ -S /bin/bash
+#
 #$ -l mem_free=4G
+#
 
-export OMP_NUM_THREADS=4
+# your code goes here
 
-rtm-gwas-assoc --vcf geno.vcf --covar gsc.evec --pheno pheno.txt \
-    --openmp --alpha 0.05 --rsq 0.981 --no-gxe
-
+date
 ```
+
+The `date` command will be executed to show the current date and time.
+
+Generally, lines starting with `#!` and `#$` in job script file should not be modified, and lines starting with `#` are for comments.
+
+Note that the newline character of job script file must be a single `LF` character (`\n`, Linux, macOS). `CR+LF` (`\r\n`, Windows OS) and `CR` (`\r`, classic Mac OS) formats are not supported.
+
+You can useThe file can be viewed and converted using VI command at the Linux terminal:
 
 ### Submitting jobs
 
