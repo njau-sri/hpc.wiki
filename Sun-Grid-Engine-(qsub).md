@@ -6,7 +6,7 @@ There are two types of jobs, **Batch Job** and **Interactive Job**.
 
 ## Batch Job
 
-Suitable for computing tasks taking long running time.
+Suitable for task taking long running time.
 
 Firstly, you need to prepare a task script, and sample job scripts can be download from https://github.com/njau-sri/hpc/tree/master/qsub
 
@@ -66,6 +66,6 @@ To cancel a job, use `qdel <job-ID>`. For example
 
 ## Interactive Job
 
-Suitable for computing tasks taking shorter run time. In login node, type `qrsh` command directly to request a terminal from compute nodes, and then commands can be executed directly.
+Suitable for task taking shorter run time. In login node, type `qrsh` command directly to request a terminal from compute nodes, and then commands can be executed directly.
 
     qrsh
