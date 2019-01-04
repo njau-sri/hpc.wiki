@@ -1,8 +1,8 @@
 There are two types of jobs, **Batch Job** and **Interactive Job**
 
-**Batch Job** is for task taking long run time, and requires a job script for submission
+**Batch Job** is usually for task taking long run time, and requires a job script for submission
 
-**Interactive Job** is for task taking short run time, and provide a computation terminal for command execution
+**Interactive Job** is usually for task taking short run time, and provide a computation terminal for command execution
 
 ## Batch Job
 
