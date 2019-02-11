@@ -1,6 +1,6 @@
 Welcome to the NCSI HPC wiki!
 
-# !!! WARNING !!!
+# !!! Important Notice !!!
 
 Login node is only used for submitting jobs and transferring files.
 
