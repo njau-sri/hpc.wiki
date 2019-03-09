@@ -40,6 +40,6 @@ date
 
     bjobs
 
-## Canceling a job
+## Cancelling a job
 
     bkill
