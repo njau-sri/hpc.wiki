@@ -35,3 +35,7 @@ date
 # Interactive Job
 
     bsub -Is bash
+
+### Job status
+
+    bjobs
