@@ -39,3 +39,7 @@ date
 ## Job status
 
     bjobs
+
+## Canceling a job
+
+    bkill
