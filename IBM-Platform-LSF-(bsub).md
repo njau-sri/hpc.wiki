@@ -1,4 +1,4 @@
-# Batch Job
+## Batch Job
 
 ### Script file
 
@@ -32,10 +32,10 @@ date
 
     bsub < assoc.sh
 
-# Interactive Job
+## Interactive Job
 
     bsub -Is bash
 
-### Job status
+## Job status
 
     bjobs
