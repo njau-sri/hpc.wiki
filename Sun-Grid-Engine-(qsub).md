@@ -31,20 +31,22 @@ The `date` command will be executed to show the current date and time.
 
 Generally, lines starting with `#!` and `#$` in job script file should not be modified, and lines starting with `#` are for comments.
 
-Note that the newline character of job script file must be a single `LF` character (`\n`, Linux, macOS).
+Note that the newline character of job script file must be a single `LF` character (`\n`, Linux, macOS). Newline format `CR+LF` (`\r\n`, Windows OS) and `CR` (`\r`, classic Mac OS) are not supported.
 
-Newline format `CR+LF` (`\r\n`, Windows OS) and `CR` (`\r`, classic Mac OS) are not supported.
+You can use the `vi` utility to check the newline format,
 
-However, it is very easy to perform format conversion using `vi` command in login node
+    vi example.sh
 
-    vi hello.sh
+Then enter the command and press **Enter** to show the format.
 
-Then enter the following two commands in turn and press **Enter**.
+    :set ff
 
-    :set fileformat=unix
+It is also very easy to perform format conversion. In vi mode, enter the following two commands in turn and press **Enter**.
+
+    :set ff=unix
     :wq
 
-where `:set fileformat=unix` converts newline characters to `LF`, and `:wq` saves the file and exits. You can also use `:set fileformat=dos` to convert newline characters back to `CR+LF`.
+where `:set ff=unix` converts newline characters to `LF`, and `:wq` saves the file and exits. You can also use `:set ff=dos` to convert newline characters back to `CR+LF`.
 
 **Submit a job**
 
