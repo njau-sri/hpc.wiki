@@ -8,7 +8,7 @@ There are two types of jobs, **Batch Job** and **Interactive Job**.
 
 Suitable for task taking long running time.
 
-Firstly, you need to prepare a task script containing commands to be executed. Sample scripts can be downloaded from https://github.com/njau-sri/hpc/tree/master/qsub
+Firstly, you need to prepare a task script containing some commands to be executed. Sample scripts can be downloaded from https://github.com/njau-sri/hpc/tree/master/qsub
 
 For example, the `hello.sh` is a job script file, and the contents are
 
