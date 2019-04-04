@@ -6,7 +6,7 @@ Login node is only used for submitting jobs and transferring files.
 
 It is **FORBIDDEN** to execute job commands directly for computation.
 
-Jobs can only be submitted through **Job Scheduler**.
+Jobs can only be submitted through [Job Scheduler](Sun-Grid-Engine-(qsub)).
 
 # Content
 
