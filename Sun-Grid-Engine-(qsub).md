@@ -48,6 +48,10 @@ It is also very easy to perform format conversion. In vi mode, enter the followi
 
 where `:set ff=unix` converts newline characters to `LF`, and `:wq` saves the file and exits. You can also use `:set ff=dos` to convert newline characters back to `CR+LF`.
 
+In addition, conversion between newline format can be performed on Windows OS by using [Notepad++](https://notepad-plus-plus.org/download/).
+
+Notepad++: `Menu Edit > EOL Conversion > Windows (CR LF) / Unix (LF)`
+
 **Submit a job**
 
 To submit a job, use `qsub <job-script-file>` command. For example,
