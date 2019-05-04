@@ -15,3 +15,5 @@
 | mv _a.txt_ _b.txt_ | rename file _a.txt_ to _b.txt_ |
 | head _a.txt_ | output the first part of file _a.txt_ |
 | tail _a.txt_ | output the last part of files _a.txt_ |
+| tar zxf _data.tar.gz_ | extract _data.tar.gz_ archive contents |
+| tar zcf _data.tar.gz_ _data_dir_ | compress _data_dir_ directory to _data.tar.gz_ file |
