@@ -22,6 +22,6 @@ The left panel is local directory, right panel is remote directory
 
 Hiding configuration files in remote server is suggested
 
-Menu **View** ==> **Directory listing filters** ==> Select **Configuration files** in remote filters.
+Menu **View** > **Directory listing filters** > Select **Configuration files** in remote filters.
 
 ![FileZilla Directory Listing Filters](https://github.com/njau-sri/hpc/blob/master/html/img/filezilla4.png)
